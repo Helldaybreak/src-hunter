@@ -2,6 +2,8 @@
 
 > 每个 playbook 的视角都是黑盒——假定只有 URL 和参数，无源码
 
+> English version: [`00-index.en.md`](00-index.en.md)
+
 ---
 
 ## 阅读建议
