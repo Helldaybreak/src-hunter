@@ -1,6 +1,6 @@
 # 贡献指南
 
-欢迎一起优化 src-hunter！
+欢迎一起优化 src-hunter！参与本项目即表示你同意遵守 [行为准则](CODE_OF_CONDUCT.md)。
 
 ## 可以贡献什么
 - 新增或完善 `references/playbooks/` 下的攻击类 playbook
