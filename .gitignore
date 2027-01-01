@@ -1,0 +1,11 @@
+.env
+.env.*
+tokens.json
+*.log
+node_modules/
+__pycache__/
+.DS_Store
+evidence/
+recon/
+references/h1-reports/raw/
+*.har
